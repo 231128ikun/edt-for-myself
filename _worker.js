@@ -7,7 +7,7 @@ const P='txt@kr.william.dwb.cc.cd';
 const S5='';
 const GS5=false;
 const D=false;
-const SUB='sub.glimmer.hidns.vip';
+const SUB='sub.glimmer.pp.ua';
 const UID='ikun';
 const K={to:6000,ui:5000,ed:8*1024,tc:64,ct:60*60*1000};
 
